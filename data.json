@@ -29,9 +29,9 @@
         "type": "Individual"
       },
       {
-        "name": "DRACH, BOB",
+        "name": "ABU-GHAZALAH, MAAD",
         "amount": "$500",
-        "type": "Individual"
+        "type": "Candidate"
       }
     ]
   },
@@ -972,6 +972,11 @@
       },
       {
         "name": "FELDMAN, STEVEN",
+        "amount": "$5,885",
+        "type": "Candidate"
+      },
+      {
+        "name": "FELDMAN, STEVEN",
         "amount": "$1,740",
         "type": "Candidate"
       },
@@ -979,11 +984,6 @@
         "name": "KHASAWNEH, MOHAMAD",
         "amount": "$500",
         "type": "Individual"
-      },
-      {
-        "name": "FELDMAN, STEVEN",
-        "amount": "$348",
-        "type": "Candidate"
       }
     ]
   },
@@ -1291,7 +1291,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, RACHEL",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "HARJES, JOHN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,765",
+        "type": "Political Action Committee"
+      }
+    ]
   },
   {
     "name": "HARRIGAN, PAT",
@@ -1322,40 +1348,34 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
-    "bioguide_id": "H001101"
-  },
-  {
-    "name": "HARRIS, MARK E",
-    "party": "REPUBLICAN PARTY",
-    "candidate_id": "H6NC09200",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": 8,
-    "voting_record": [
+    "donors": [
       {
-        "bill": "H.Res. 1075",
-        "vote": "Yes"
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$17,894",
+        "type": "Other Committee"
       },
       {
-        "bill": "S. 2503",
-        "vote": "Yes"
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$17,211",
+        "type": "Other Committee"
       },
       {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$13,058",
+        "type": "Other Committee"
       },
       {
-        "bill": "H.R. 4758",
-        "vote": "Yes"
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$11,869",
+        "type": "Other Committee"
       },
       {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$11,629",
+        "type": "Other Committee"
       }
     ],
-    "donors": [],
-    "bioguide_id": "H001102"
+    "bioguide_id": "H001101"
   },
   {
     "name": "HARRIS, MARK E",
@@ -1386,7 +1406,91 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$20,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "WILLIAMS, BRIAN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "SHINN, GEORGE",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "RUSSELL, ATLAS",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "INGRAM, MICHAEL K",
+        "amount": "$7,000",
+        "type": "Individual"
+      }
+    ],
+    "bioguide_id": "H001102"
+  },
+  {
+    "name": "HARRIS, MARK E",
+    "party": "REPUBLICAN PARTY",
+    "candidate_id": "H6NC09200",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": 8,
+    "voting_record": [
+      {
+        "bill": "H.Res. 1075",
+        "vote": "Yes"
+      },
+      {
+        "bill": "S. 2503",
+        "vote": "Yes"
+      },
+      {
+        "bill": "H.R. 6329",
+        "vote": "Yes"
+      },
+      {
+        "bill": "H.R. 4758",
+        "vote": "Yes"
+      },
+      {
+        "bill": "H.R. 4626",
+        "vote": "Yes"
+      }
+    ],
+    "donors": [
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$20,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "WILLIAMS, BRIAN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "SHINN, GEORGE",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "RUSSELL, ATLAS",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "INGRAM, MICHAEL K",
+        "amount": "$7,000",
+        "type": "Individual"
+      }
+    ],
     "bioguide_id": "H001102"
   },
   {
@@ -1397,7 +1501,28 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "SMITH, CHARAY DR",
+        "amount": "$25,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY",
+        "amount": "$25,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY DR",
+        "amount": "$12,395",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY",
+        "amount": "$100",
+        "type": "Candidate"
+      }
+    ]
   },
   {
     "name": "HUBBARD, CHUCK",
@@ -1407,7 +1532,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "JOHNSON, MAROLYN",
+        "amount": "$5,000",
+        "type": "Individual"
+      },
+      {
+        "name": "PAGE, ROBERT",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,500",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "MCGUIRE, KEN",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,500",
+        "type": "Political Action Committee"
+      }
+    ]
   },
   {
     "name": "HUDSON, RICHARD L. JR.",
@@ -1438,7 +1589,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "TEAM HUDSON",
+        "amount": "$121,747",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "TEAM HUDSON",
+        "amount": "$115,126",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "TEAM HUDSON",
+        "amount": "$89,847",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "TEAM HUDSON",
+        "amount": "$74,460",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "TEAM HUDSON",
+        "amount": "$56,813",
+        "type": "Political Action Committee"
+      }
+    ],
     "bioguide_id": "H001067"
   },
   {
