@@ -1255,7 +1255,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,500",
+        "type": "Organization"
+      },
+      {
+        "name": "MANDEL, SUSAN",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,500",
+        "type": "Organization"
+      },
+      {
+        "name": "MANDEL, STEPHEN",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "AIDELLS, BRUCE",
+        "amount": "$3,500",
+        "type": "Individual"
+      }
+    ]
   },
   {
     "name": "HARJES, CHRISTOPHER JOHN",
@@ -1265,7 +1291,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, RACHEL",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "HARJES, JOHN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,765",
+        "type": "Political Action Committee"
+      }
+    ]
   },
   {
     "name": "HARRIGAN, PAT",
@@ -1296,33 +1348,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "PAT HARRIGAN VICTORY COMMITTEE",
-        "amount": "$17,894",
-        "type": "Other Committee"
-      },
-      {
-        "name": "PAT HARRIGAN VICTORY COMMITTEE",
-        "amount": "$17,211",
-        "type": "Other Committee"
-      },
-      {
-        "name": "PAT HARRIGAN VICTORY COMMITTEE",
-        "amount": "$13,058",
-        "type": "Other Committee"
-      },
-      {
-        "name": "PAT HARRIGAN VICTORY COMMITTEE",
-        "amount": "$11,869",
-        "type": "Other Committee"
-      },
-      {
-        "name": "PAT HARRIGAN VICTORY COMMITTEE",
-        "amount": "$11,629",
-        "type": "Other Committee"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "H001101"
   },
   {
@@ -1354,33 +1380,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$57,240",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$20,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "WILLIAMS, BRIAN",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "SHINN, GEORGE",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "RUSSELL, ATLAS",
-        "amount": "$7,000",
-        "type": "Individual"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "H001102"
   },
   {
@@ -1412,33 +1412,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$57,240",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$20,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "WILLIAMS, BRIAN",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "SHINN, GEORGE",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "RUSSELL, ATLAS",
-        "amount": "$7,000",
-        "type": "Individual"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "H001102"
   },
   {
@@ -1449,28 +1423,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "SMITH, CHARAY DR",
-        "amount": "$25,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "SMITH, CHARAY",
-        "amount": "$25,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "SMITH, CHARAY DR",
-        "amount": "$12,395",
-        "type": "Candidate"
-      },
-      {
-        "name": "SMITH, CHARAY",
-        "amount": "$100",
-        "type": "Candidate"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "HUBBARD, CHUCK",
@@ -1480,33 +1433,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "JOHNSON, MAROLYN",
-        "amount": "$5,000",
-        "type": "Individual"
-      },
-      {
-        "name": "PAGE, ROBERT",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MCGUIRE, KEN",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "HUDSON, RICHARD L. JR.",
@@ -1537,33 +1464,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "TEAM HUDSON",
-        "amount": "$121,747",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "TEAM HUDSON",
-        "amount": "$115,126",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "TEAM HUDSON",
-        "amount": "$89,847",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "TEAM HUDSON",
-        "amount": "$74,460",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "TEAM HUDSON",
-        "amount": "$56,813",
-        "type": "Political Action Committee"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "H001067"
   },
   {
@@ -1574,33 +1475,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "HUDSPETH, RICHARD W.",
-        "amount": "$36,500",
-        "type": "Candidate"
-      },
-      {
-        "name": "HUDSPETH, RICHARD DR.",
-        "amount": "$7,746",
-        "type": "Candidate"
-      },
-      {
-        "name": "AMERICAN ACADEMY OF FAMILY PHYSICIANS POLITICAL ACTION COMMITTEE (FAMMEDPAC)",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "HUDSPETH, RICHARD W.",
-        "amount": "$3,500",
-        "type": "Candidate"
-      },
-      {
-        "name": "HUDSPETH, RICHARD W.",
-        "amount": "$3,500",
-        "type": "Candidate"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "JASLOW, ALLISON",
@@ -1610,33 +1485,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "CROSSPARTISAN PAC 1",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "PRO-CHOICE MAJORITY 2026",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "LABORERS' INTERNATIONAL UNION OF NORTH AMERICA",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "TISCH, JONATHAN",
-        "amount": "$3,500",
-        "type": "Individual"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "JEFFERSON, CYRIL",
@@ -1646,33 +1495,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "HUBSPOT",
-        "amount": "$6,073",
-        "type": "Organization"
-      },
-      {
-        "name": "PAC TO THE FUTURE",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "SHEARING, MIRIAM",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "STANBACK, FRED",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "CONGDON, DAVID S",
-        "amount": "$3,500",
-        "type": "Individual"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "KASSAY, ALYSA",
@@ -1734,33 +1557,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "SHIER, DOUGLAS",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "SALMON, NANCY",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "SALMON, EDWARD",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "MADDOX, WENDY HEAVNER",
-        "amount": "$3,500",
-        "type": "Individual"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "MCCONKEY, JOSH",
@@ -1801,33 +1598,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "MCDOWELL VICTORY FUND",
-        "amount": "$40,208",
-        "type": "Other Committee"
-      },
-      {
-        "name": "MCDOWELL VICTORY FUND",
-        "amount": "$32,922",
-        "type": "Other Committee"
-      },
-      {
-        "name": "WINRED",
-        "amount": "$15,180",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "WINRED",
-        "amount": "$14,749",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MCDOWELL, ADDISON",
-        "amount": "$13,560",
-        "type": "Candidate"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "M001240"
   },
   {
@@ -1838,33 +1609,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "LAWSON, JANET",
-        "amount": "$3,295",
-        "type": "Individual"
-      },
-      {
-        "name": "DANDY, BLANCA",
-        "amount": "$2,668",
-        "type": "Individual"
-      },
-      {
-        "name": "WALLACE, JOHN",
-        "amount": "$2,000",
-        "type": "Individual"
-      },
-      {
-        "name": "LITTIN, FRANCES",
-        "amount": "$993",
-        "type": "Individual"
-      },
-      {
-        "name": "LITTIN, FRANCES",
-        "amount": "$993",
-        "type": "Individual"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "MOORE, TIM",
@@ -1895,33 +1640,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "MOORE VICTORY COMMITTEE",
-        "amount": "$113,875",
-        "type": "Other Committee"
-      },
-      {
-        "name": "MOORE VICTORY COMMITTEE",
-        "amount": "$41,147",
-        "type": "Other Committee"
-      },
-      {
-        "name": "SUMEDHA, FRU DR",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "WEISBERG, WILLIAM I",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "M001236"
   }
 ]
