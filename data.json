@@ -1291,33 +1291,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "HARJES, CHRISTOPHER JOHN",
-        "amount": "$20,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "HARJES, CHRISTOPHER JOHN",
-        "amount": "$20,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "HARJES, RACHEL",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "HARJES, JOHN",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,765",
-        "type": "Political Action Committee"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "HARRIGAN, PAT",
@@ -1864,33 +1838,7 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": [
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "SHIER, DOUGLAS",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "SALMON, NANCY",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "SALMON, EDWARD",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "MADDOX, WENDY HEAVNER",
-        "amount": "$3,500",
-        "type": "Individual"
-      }
-    ]
+    "donors": []
   },
   {
     "name": "MCCONKEY, JOSH",
@@ -2025,33 +1973,7 @@
         "vote": "Yes"
       }
     ],
-    "donors": [
-      {
-        "name": "MOORE VICTORY COMMITTEE",
-        "amount": "$113,875",
-        "type": "Other Committee"
-      },
-      {
-        "name": "MOORE VICTORY COMMITTEE",
-        "amount": "$41,147",
-        "type": "Other Committee"
-      },
-      {
-        "name": "SUMEDHA, FRU DR",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "WEISBERG, WILLIAM I",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA, INC. POLITICAL ACTION COMMITTEE (INSURPAC)",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      }
-    ],
+    "donors": [],
     "bioguide_id": "M001236"
   }
 ]
