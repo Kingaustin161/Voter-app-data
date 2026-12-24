@@ -1291,7 +1291,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, CHRISTOPHER JOHN",
+        "amount": "$20,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "HARJES, RACHEL",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "HARJES, JOHN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,765",
+        "type": "Political Action Committee"
+      }
+    ]
   },
   {
     "name": "HARRIGAN, PAT",
@@ -1322,7 +1348,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$17,894",
+        "type": "Other Committee"
+      },
+      {
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$17,211",
+        "type": "Other Committee"
+      },
+      {
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$13,058",
+        "type": "Other Committee"
+      },
+      {
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$11,869",
+        "type": "Other Committee"
+      },
+      {
+        "name": "PAT HARRIGAN VICTORY COMMITTEE",
+        "amount": "$11,629",
+        "type": "Other Committee"
+      }
+    ],
     "bioguide_id": "H001101"
   },
   {
@@ -1354,7 +1406,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$57,240",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$20,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "WILLIAMS, BRIAN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "SHINN, GEORGE",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "RUSSELL, ATLAS",
+        "amount": "$7,000",
+        "type": "Individual"
+      }
+    ],
     "bioguide_id": "H001102"
   },
   {
@@ -1386,7 +1464,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$57,240",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "MARK HARRIS VICTORY FUND",
+        "amount": "$20,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "WILLIAMS, BRIAN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "SHINN, GEORGE",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "RUSSELL, ATLAS",
+        "amount": "$7,000",
+        "type": "Individual"
+      }
+    ],
     "bioguide_id": "H001102"
   },
   {
@@ -1397,7 +1501,28 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "SMITH, CHARAY DR",
+        "amount": "$25,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY",
+        "amount": "$25,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY DR",
+        "amount": "$12,395",
+        "type": "Candidate"
+      },
+      {
+        "name": "SMITH, CHARAY",
+        "amount": "$100",
+        "type": "Candidate"
+      }
+    ]
   },
   {
     "name": "HUBBARD, CHUCK",
@@ -1572,7 +1697,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "MCDOWELL VICTORY FUND",
+        "amount": "$40,208",
+        "type": "Other Committee"
+      },
+      {
+        "name": "MCDOWELL VICTORY FUND",
+        "amount": "$32,922",
+        "type": "Other Committee"
+      },
+      {
+        "name": "WINRED",
+        "amount": "$15,180",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "WINRED",
+        "amount": "$14,749",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "MCDOWELL, ADDISON",
+        "amount": "$13,560",
+        "type": "Candidate"
+      }
+    ],
     "bioguide_id": "M001240"
   },
   {
