@@ -1380,64 +1380,6 @@
   {
     "name": "HARRIS, MARK E",
     "party": "REPUBLICAN PARTY",
-    "candidate_id": "H4NC08066",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 8,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "Yes"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
-      }
-    ],
-    "donors": [
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$57,240",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MARK HARRIS VICTORY FUND",
-        "amount": "$20,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "WILLIAMS, BRIAN",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "SHINN, GEORGE",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "RUSSELL, ATLAS",
-        "amount": "$7,000",
-        "type": "Individual"
-      }
-    ],
-    "bioguide_id": "H001102"
-  },
-  {
-    "name": "HARRIS, MARK E",
-    "party": "REPUBLICAN PARTY",
     "candidate_id": "H6NC09200",
     "incumbent_challenger": "Challenger",
     "photo_url": null,
@@ -2053,5 +1995,41 @@
       }
     ],
     "bioguide_id": "M001236"
+  },
+  {
+    "name": "MORLEY, HARRY CLARE MR JR",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC10208",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "SPINDEL, MITCHEL DR.",
+        "amount": "$1,000",
+        "type": "Individual"
+      },
+      {
+        "name": "WARREN, LISA",
+        "amount": "$1,000",
+        "type": "Individual"
+      },
+      {
+        "name": "CONSOLIDATED PRESS",
+        "amount": "$657",
+        "type": "Organization"
+      },
+      {
+        "name": "MORLEY, HARRY CLARE JR.",
+        "amount": "$500",
+        "type": "Candidate"
+      },
+      {
+        "name": "MCCABE, TONY",
+        "amount": "$500",
+        "type": "Individual"
+      }
+    ]
   }
 ]
