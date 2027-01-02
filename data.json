@@ -36,100 +36,6 @@
     ]
   },
   {
-    "name": "ADAMS, ALMA SHEALEY",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H4NC12100",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 12,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "No"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "No"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "No"
-      }
-    ],
-    "donors": [
-      {
-        "name": "UNITE HERE TIP CAMPAIGN COMMITTEE",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "FAIR ISAAC CORPORATION POLITICAL ACTION COMMITTEE (FICO PAC)",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "LENDINGTREE LLC POLITICAL ACTION COMMITTEE",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "AMERICAN POSTAL WORKERS UNION COMMITTEE ON POLITICAL ACTION",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "UNUM GROUP POLITICAL ACTION COMMITTEE (UNUMPAC)",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      }
-    ],
-    "bioguide_id": "A000370"
-  },
-  {
-    "name": "AGER, JAMIE",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H6NC11248",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "HOUSE VICTORY PROJECT 2026",
-        "amount": "$209,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "DEM RISING 2026",
-        "amount": "$23,850",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "AGER VICTORY FUND",
-        "amount": "$18,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "DEM RISING 2026",
-        "amount": "$14,200",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "AGER VICTORY FUND",
-        "amount": "$12,000",
-        "type": "Political Action Committee"
-      }
-    ]
-  },
-  {
     "name": "AGUILAR, ANTHONY BAILEY MR.",
     "party": "GREEN PARTY",
     "candidate_id": "H6NC13244",
@@ -274,42 +180,6 @@
     ]
   },
   {
-    "name": "BARRINGER, PAUL",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H6NC13228",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "BARRINGER, PAUL",
-        "amount": "$122,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "BARRINGER, PAUL",
-        "amount": "$115,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "BARRINGER, PAUL",
-        "amount": "$105,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "BARRINGER, PAUL",
-        "amount": "$92,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "COMMUNICATIONS WORKERS OF AMERICA - COPE POLITICAL CONTRIBUTIONS COMMITTEE",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      }
-    ]
-  },
-  {
     "name": "BARR, KATE",
     "party": "REPUBLICAN PARTY",
     "candidate_id": "H6NC14044",
@@ -342,42 +212,6 @@
         "name": "BARR, KATE",
         "amount": "$1,501",
         "type": "Candidate"
-      }
-    ]
-  },
-  {
-    "name": "BELL, ASHLEY",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H6NC10174",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "BAN ASSAULT WEAPONS NOW PAC",
-        "amount": "$5,000",
-        "type": "Other Committee"
-      },
-      {
-        "name": "BELL, ASHLEY",
-        "amount": "$5,000",
-        "type": "Candidate"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Other Committee"
-      },
-      {
-        "name": "CHAMBERS, JAMES",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "WARREN, MAC",
-        "amount": "$3,500",
-        "type": "Individual"
       }
     ]
   },
@@ -598,42 +432,6 @@
     ]
   },
   {
-    "name": "CAUDLE, WEST",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H6NC10182",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "CAUDLE, WEST",
-        "amount": "$13,258",
-        "type": "Candidate"
-      },
-      {
-        "name": "NORTH CAROLINA DEMOCRATIC PARTY",
-        "amount": "$3,000",
-        "type": "Political Party Committee"
-      },
-      {
-        "name": "NORTH CAROLINA DEMOCRATIC PARTY",
-        "amount": "$3,000",
-        "type": "Political Party Committee"
-      },
-      {
-        "name": "NORTH CAROLINA DEMOCRATIC PARTY",
-        "amount": "$3,000",
-        "type": "Political Party Committee"
-      },
-      {
-        "name": "CAUDLE, WEST",
-        "amount": "$2,500",
-        "type": "Candidate"
-      }
-    ]
-  },
-  {
     "name": "CLAYTON, DAVID",
     "party": "INDEPENDENT",
     "candidate_id": "H6NC05133",
@@ -776,64 +574,6 @@
         "type": "Individual"
       }
     ]
-  },
-  {
-    "name": "DAVIS, DON",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H2NC02287",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 1,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "No"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "No"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
-      }
-    ],
-    "donors": [
-      {
-        "name": "HOUSE VICTORY PROJECT 2026",
-        "amount": "$342,030",
-        "type": "Other Committee"
-      },
-      {
-        "name": "JEFFRIES BATTLEGROUND PROTECTION FUND",
-        "amount": "$28,530",
-        "type": "Other Committee"
-      },
-      {
-        "name": "HOUSE VICTORY PROJECT 2026",
-        "amount": "$27,800",
-        "type": "Other Committee"
-      },
-      {
-        "name": "FRONTLINE PROTECTION FUND",
-        "amount": "$25,700",
-        "type": "Other Committee"
-      },
-      {
-        "name": "CLARK FRONTLINE VICTORY FUND",
-        "amount": "$15,700",
-        "type": "Other Committee"
-      }
-    ],
-    "bioguide_id": "D000230"
   },
   {
     "name": "DAVIS, MORRIS D. COL.",
@@ -1024,122 +764,6 @@
     ]
   },
   {
-    "name": "FOUSHEE, VALERIE",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H2NC06114",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 4,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "No"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "No"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "No"
-      }
-    ],
-    "donors": [
-      {
-        "name": "NGP VAN",
-        "amount": "$8,050",
-        "type": "Organization"
-      },
-      {
-        "name": "UNITED STEELWORKERS POLITICAL ACTION FUND",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "NATIONAL ASSOCIATION OF REALTORS POLITICAL ACTION COMMITTEE",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MACHINISTS NON PARTISAN POLITICAL LEAGUE OF THE INTERNATIONAL ASSOCIATION OF MACHINISTS & AEROSPACE WORKERS",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "CARPENTERS LEGISLATIVE IMPROVEMENT COMMITTEE UNITED BROTHERHOOD OF CARPENTERS AND JOINERS",
-        "amount": "$5,000",
-        "type": "Political Action Committee"
-      }
-    ],
-    "bioguide_id": "F000477"
-  },
-  {
-    "name": "FOXX, VIRGINIA ANN",
-    "party": "REPUBLICAN PARTY",
-    "candidate_id": "H4NC05146",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 5,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "Yes"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "No"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
-      }
-    ],
-    "donors": [
-      {
-        "name": "RONALD BLUE TRUST",
-        "amount": "$127,662",
-        "type": "Organization"
-      },
-      {
-        "name": "SHAKOPEE MDEWAKANTON SIOUX COMMUNITY",
-        "amount": "$7,000",
-        "type": "Organization"
-      },
-      {
-        "name": "LUPOLI, NILOUFAR H. MRS.",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "LOCKETT, NINA H. MRS.",
-        "amount": "$7,000",
-        "type": "Individual"
-      },
-      {
-        "name": "HOSSEINI, NIKA K. MS.",
-        "amount": "$7,000",
-        "type": "Individual"
-      }
-    ],
-    "bioguide_id": "F000450"
-  },
-  {
     "name": "GANORKAR, MAHESH",
     "party": "REPUBLICAN PARTY",
     "candidate_id": "H2NC06106",
@@ -1242,42 +866,6 @@
       },
       {
         "name": "RICH, JENNIFER WINSTON",
-        "amount": "$3,500",
-        "type": "Individual"
-      }
-    ]
-  },
-  {
-    "name": "HARDY, KIMBERLY DR.",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H6NC07196",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Organization"
-      },
-      {
-        "name": "MANDEL, SUSAN",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Organization"
-      },
-      {
-        "name": "MANDEL, STEPHEN",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "AIDELLS, BRUCE",
         "amount": "$3,500",
         "type": "Individual"
       }
@@ -1467,42 +1055,6 @@
     ]
   },
   {
-    "name": "HUBBARD, CHUCK",
-    "party": "DEMOCRATIC PARTY",
-    "candidate_id": "H4NC05294",
-    "incumbent_challenger": "Challenger",
-    "photo_url": null,
-    "district": null,
-    "voting_record": null,
-    "donors": [
-      {
-        "name": "JOHNSON, MAROLYN",
-        "amount": "$5,000",
-        "type": "Individual"
-      },
-      {
-        "name": "PAGE, ROBERT",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MCGUIRE, KEN",
-        "amount": "$3,500",
-        "type": "Individual"
-      },
-      {
-        "name": "ACTBLUE",
-        "amount": "$3,500",
-        "type": "Political Action Committee"
-      }
-    ]
-  },
-  {
     "name": "HUDSON, RICHARD L. JR.",
     "party": "REPUBLICAN PARTY",
     "candidate_id": "H2NC08185",
@@ -1676,7 +1228,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "KASSAY, ALYSA",
+        "amount": "$8,578",
+        "type": "Candidate"
+      },
+      {
+        "name": "KASSAY, ALYSA",
+        "amount": "$7,500",
+        "type": "Candidate"
+      },
+      {
+        "name": "KASSAY, ALYSA",
+        "amount": "$5,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "KASSAY, ALYSA",
+        "amount": "$5,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "KASSAY, ALYSA",
+        "amount": "$3,494",
+        "type": "Candidate"
+      }
+    ]
   },
   {
     "name": "KNOTT, BRAD",
@@ -1707,7 +1285,33 @@
         "vote": "Yes"
       }
     ],
-    "donors": [],
+    "donors": [
+      {
+        "name": "KNOTT VICTORY COMMITTEE",
+        "amount": "$58,492",
+        "type": "Other Committee"
+      },
+      {
+        "name": "KNOTT VICTORY COMMITTEE",
+        "amount": "$45,502",
+        "type": "Other Committee"
+      },
+      {
+        "name": "KNOTT VICTORY COMMITTEE",
+        "amount": "$32,949",
+        "type": "Other Committee"
+      },
+      {
+        "name": "KNOTT VICTORY COMMITTEE",
+        "amount": "$31,241",
+        "type": "Other Committee"
+      },
+      {
+        "name": "KNOTT BUCKHOUT MAJORITY FUND",
+        "amount": "$22,940",
+        "type": "Other Committee"
+      }
+    ],
     "bioguide_id": "K000405"
   },
   {
@@ -1718,7 +1322,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "LAWRENCE, JACOB ROBERT",
+        "amount": "$15,550",
+        "type": "Candidate"
+      },
+      {
+        "name": "LAWRENCE, JACOB ROBERT",
+        "amount": "$8,600",
+        "type": "Candidate"
+      },
+      {
+        "name": "WOLFE, LAURA",
+        "amount": "$1,000",
+        "type": "Individual"
+      },
+      {
+        "name": "KOVNER, PETE",
+        "amount": "$1,000",
+        "type": "Individual"
+      },
+      {
+        "name": "GRIFFIN, GARETH",
+        "amount": "$1,000",
+        "type": "Individual"
+      }
+    ]
   },
   {
     "name": "MADDOX, PAUL",
@@ -1728,7 +1358,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
+    "donors": [
+      {
+        "name": "ACTBLUE",
+        "amount": "$3,500",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "SHIER, DOUGLAS",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "SALMON, NANCY",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "SALMON, EDWARD",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "MADDOX, WENDY HEAVNER",
+        "amount": "$3,500",
+        "type": "Individual"
+      }
+    ]
   },
   {
     "name": "MCCONKEY, JOSH",
@@ -1741,64 +1397,6 @@
     "donors": []
   },
   {
-    "name": "MCDOWELL, ADDISON",
-    "party": "REPUBLICAN PARTY",
-    "candidate_id": "H4NC06177",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 6,
-    "voting_record": [
-      {
-        "bill": "H.Res. 1075",
-        "vote": "Yes"
-      },
-      {
-        "bill": "S. 2503",
-        "vote": "No"
-      },
-      {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4758",
-        "vote": "Yes"
-      },
-      {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
-      }
-    ],
-    "donors": [
-      {
-        "name": "MCDOWELL VICTORY FUND",
-        "amount": "$40,208",
-        "type": "Other Committee"
-      },
-      {
-        "name": "MCDOWELL VICTORY FUND",
-        "amount": "$32,922",
-        "type": "Other Committee"
-      },
-      {
-        "name": "WINRED",
-        "amount": "$15,180",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "WINRED",
-        "amount": "$14,749",
-        "type": "Political Action Committee"
-      },
-      {
-        "name": "MCDOWELL, ADDISON",
-        "amount": "$13,560",
-        "type": "Candidate"
-      }
-    ],
-    "bioguide_id": "M001240"
-  },
-  {
     "name": "MCGINNIS, BRIAN",
     "party": "INDEPENDENT",
     "candidate_id": "H6NC02213",
@@ -1806,39 +1404,33 @@
     "photo_url": null,
     "district": null,
     "voting_record": null,
-    "donors": []
-  },
-  {
-    "name": "MOORE, TIM",
-    "party": "REPUBLICAN PARTY",
-    "candidate_id": "H4NC14015",
-    "incumbent_challenger": "Incumbent",
-    "photo_url": null,
-    "district": 14,
-    "voting_record": [
+    "donors": [
       {
-        "bill": "H.Res. 1075",
-        "vote": "Yes"
+        "name": "LAWSON, JANET",
+        "amount": "$3,295",
+        "type": "Individual"
       },
       {
-        "bill": "S. 2503",
-        "vote": "No"
+        "name": "DANDY, BLANCA",
+        "amount": "$2,668",
+        "type": "Individual"
       },
       {
-        "bill": "H.R. 6329",
-        "vote": "Yes"
+        "name": "WALLACE, JOHN",
+        "amount": "$2,000",
+        "type": "Individual"
       },
       {
-        "bill": "H.R. 4758",
-        "vote": "Yes"
+        "name": "LITTIN, FRANCES",
+        "amount": "$993",
+        "type": "Individual"
       },
       {
-        "bill": "H.R. 4626",
-        "vote": "Yes"
+        "name": "LITTIN, FRANCES",
+        "amount": "$993",
+        "type": "Individual"
       }
-    ],
-    "donors": [],
-    "bioguide_id": "M001236"
+    ]
   },
   {
     "name": "MORLEY, HARRY CLARE MR JR",
@@ -1875,5 +1467,386 @@
         "type": "Individual"
       }
     ]
+  },
+  {
+    "name": "NICHOLI, ALEXANDER",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC13236",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "NORTH CAROLINA DEMOCRATIC PARTY - FEDERAL",
+        "amount": "$3,000",
+        "type": "Political Party Committee"
+      },
+      {
+        "name": "NICHOLI, ALEXANDER",
+        "amount": "$2,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "NICHOLI, ALEXANDER",
+        "amount": "$1,740",
+        "type": "Candidate"
+      },
+      {
+        "name": "NICHOLI, ALEXANDER",
+        "amount": "$301",
+        "type": "Candidate"
+      }
+    ]
+  },
+  {
+    "name": "OJEDA, RICHARD N.",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC09218",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "ACTBLUE",
+        "amount": "$80,647",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$80,647",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$80,647",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$80,647",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$80,647",
+        "type": "Political Action Committee"
+      }
+    ]
+  },
+  {
+    "name": "OPPENHEIM, JESSE",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC08194",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "OPPENHEIM, JESSE",
+        "amount": "$13,386",
+        "type": "Candidate"
+      },
+      {
+        "name": "OPPENHEIM, JESSE",
+        "amount": "$6,294",
+        "type": "Candidate"
+      },
+      {
+        "name": "BOBBY KERNS PRODUCTIONS",
+        "amount": "$6,000",
+        "type": "Organization"
+      },
+      {
+        "name": "WIENER, MARY",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "WIENER, KATHRYN",
+        "amount": "$3,500",
+        "type": "Individual"
+      }
+    ]
+  },
+  {
+    "name": "RABAH, RYAN",
+    "party": "INDEPENDENT",
+    "candidate_id": "H6NC12121",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "NEUNER, ERIC",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "NEUNER, ERIC",
+        "amount": "$3,500",
+        "type": "Individual"
+      },
+      {
+        "name": "RABAH, RYAN",
+        "amount": "$1,500",
+        "type": "Candidate"
+      },
+      {
+        "name": "NEUNER, ERIC",
+        "amount": "$-3,500",
+        "type": "Individual"
+      }
+    ]
+  },
+  {
+    "name": "ROBERSON, SANDY",
+    "party": "REPUBLICAN PARTY",
+    "candidate_id": "H2NC02253",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "ROBERSON, SANDY",
+        "amount": "$1,000,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "ROBERSON, SANDY",
+        "amount": "$750,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "ROBERSON, SANDY",
+        "amount": "$750,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "ROBERSON, SANDY",
+        "amount": "$500,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "VICTORY EAST",
+        "amount": "$5,000",
+        "type": "Political Action Committee"
+      }
+    ]
+  },
+  {
+    "name": "RUSSELL, ASHLEY NICOLE",
+    "party": "REPUBLICAN PARTY",
+    "candidate_id": "H6NC01140",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "RUSSELL, ASHLEY-NICOLE",
+        "amount": "$61,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "RUSSELL, ASHLEY-NICOLE",
+        "amount": "$42,400",
+        "type": "Candidate"
+      },
+      {
+        "name": "RUSSELL, ASHLEY-NICOLE",
+        "amount": "$40,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "RUSSELL, ASHLEY-NICOLE",
+        "amount": "$9,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "RUSSELL, ASHLEY-NICOLE",
+        "amount": "$3,553",
+        "type": "Candidate"
+      }
+    ]
+  },
+  {
+    "name": "SCHULTE, CHRIS",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC03187",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "NORTH CAROLINA DEMOCRATIC PARTY",
+        "amount": "$3,000",
+        "type": "Organization"
+      },
+      {
+        "name": "UNSWORTH, ANDREW C",
+        "amount": "$1,500",
+        "type": "Individual"
+      },
+      {
+        "name": "ACTBLUE",
+        "amount": "$1,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "DOLEJS, CHARLES",
+        "amount": "$1,000",
+        "type": "Individual"
+      },
+      {
+        "name": "WASHINGTON, ANGELIA",
+        "amount": "$1,000",
+        "type": "Individual"
+      }
+    ]
+  },
+  {
+    "name": "SIN, MATTHEW",
+    "party": "REPUBLICAN PARTY",
+    "candidate_id": "H6NC10216",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "SIN, MATTHEW",
+        "amount": "$5,100",
+        "type": "Candidate"
+      },
+      {
+        "name": "SIN, MATTHEW",
+        "amount": "$1,740",
+        "type": "Candidate"
+      }
+    ]
+  },
+  {
+    "name": "SMITH, ADAM R.",
+    "party": "REPUBLICAN PARTY",
+    "candidate_id": "H6NC11263",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "GATORPAC",
+        "amount": "$10,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "CHIORANDO, JOHN",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "RAMSEY, JASON",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "MAFRIGE, DAVID Z.",
+        "amount": "$7,000",
+        "type": "Individual"
+      },
+      {
+        "name": "GATORPAC",
+        "amount": "$5,000",
+        "type": "Political Action Committee"
+      }
+    ]
+  },
+  {
+    "name": "SMITH, RAYMOND EDWARD DR. JR.",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC03229",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "DEMOCRACY ENGINE, LLC",
+        "amount": "$6,791",
+        "type": "Organization"
+      },
+      {
+        "name": "JOBS, EDUCATION, & FAMILIES FIRST JEFF PAC",
+        "amount": "$5,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "MACHINIST'S NON-PARTISAN POLITICAL LEAGUE MULTI CANDIDATE COMMITTEE",
+        "amount": "$5,000",
+        "type": "Organization"
+      },
+      {
+        "name": "CONGRESSIONAL BLACK CAUCUS PAC",
+        "amount": "$5,000",
+        "type": "Political Action Committee"
+      },
+      {
+        "name": "BRIDGE PAC",
+        "amount": "$5,000",
+        "type": "Organization"
+      }
+    ]
+  },
+  {
+    "name": "WATSON, COLBY",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC08202",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": [
+      {
+        "name": "WATSON, COLBY",
+        "amount": "$5,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "WATSON, COLBY",
+        "amount": "$5,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "WATSON, COLBY",
+        "amount": "$3,000",
+        "type": "Candidate"
+      },
+      {
+        "name": "NORTH CAROLINA DEMOCRATIC PARTY",
+        "amount": "$3,000",
+        "type": "Political Party Committee"
+      },
+      {
+        "name": "WATSON, COLBY",
+        "amount": "$2,500",
+        "type": "Candidate"
+      }
+    ]
+  },
+  {
+    "name": "WOMACK, LAKESHA",
+    "party": "DEMOCRATIC PARTY",
+    "candidate_id": "H6NC14069",
+    "incumbent_challenger": "Challenger",
+    "photo_url": null,
+    "district": null,
+    "voting_record": null,
+    "donors": []
   }
 ]
